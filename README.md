@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (897 estudios)
+# Estudios de vivienda: Colombia — Aptología (898 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -884,6 +884,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Barranquilla (Colombia): con gimnasio el m² cuesta 23,9 % más (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-ab3ddc.readthedocs.io/es/latest/prima-gimnasio-venta-barranquilla-colombia) — estudio: <https://www.aptologia.com/estudios/prima-gimnasio-venta-barranquilla-colombia>
 - [Venta en Bucaramanga (Colombia) por número de habitaciones: de $ 340.000.000 (2 habitaciones) a $ 492.500.000 (3 habitaciones) (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-ab3ddc.readthedocs.io/es/latest/precio-por-habitaciones-venta-bucaramanga-colombia) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-bucaramanga-colombia>
 - [Venta en Bucaramanga (Colombia) vs Lourinhã (Portugal): Lourinhã (Portugal) es 4,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-ab3ddc.readthedocs.io/es/latest/comparar-venta-bucaramanga-co-vs-lourinha-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-lourinha-pt>
+- [Venta en Bucaramanga (Colombia) vs Vernon (Canadá): Vernon (Canadá) es 3,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-ab3ddc.readthedocs.io/es/latest/comparar-venta-bucaramanga-co-vs-vernon-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-vernon-ca>
 - [Venta en Colombia: con ascensor el m² cuesta 9,6 % más (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-ab3ddc.readthedocs.io/es/latest/prima-ascensor-venta-colombia) — estudio: <https://www.aptologia.com/estudios/prima-ascensor-venta-colombia>
 - [Vivir en Barranquilla en cifras: arriendo de $ 2.500.000, 12,3 delitos por 1.000 habitantes y 68,7 % de internet por fibra (diciembre de 2026)](https://aptologia-aptologia-docs-colombia-ab3ddc.readthedocs.io/es/latest/vivir-en-barranquilla-arriendo-seguridad-internet-colombia) — estudio: <https://www.aptologia.com/estudios/vivir-en-barranquilla-arriendo-seguridad-internet-colombia>
 - [¿Qué tan desiguales son los precios de arriendo en Anapoima (Colombia)? Gini de 0,11 y el m² del 10 % más caro vale 1,6 veces el del 10 % más barato (diciembre](https://aptologia-aptologia-docs-colombia-ab3ddc.readthedocs.io/es/latest/desigualdad-precios-m2-arriendo-anapoima-colombia) — estudio: <https://www.aptologia.com/estudios/desigualdad-precios-m2-arriendo-anapoima-colombia>
