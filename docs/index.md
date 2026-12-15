@@ -1,4 +1,4 @@
-# Estudios de vivienda: Colombia — Aptología (898 estudios)
+# Estudios de vivienda: Colombia — Aptología (899 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -885,6 +885,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Bucaramanga (Colombia) por número de habitaciones: de $ 340.000.000 (2 habitaciones) a $ 492.500.000 (3 habitaciones) (diciembre de 2026)](precio-por-habitaciones-venta-bucaramanga-colombia.md) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-bucaramanga-colombia>
 - [Venta en Bucaramanga (Colombia) vs Lourinhã (Portugal): Lourinhã (Portugal) es 4,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-lourinha-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-lourinha-pt>
 - [Venta en Bucaramanga (Colombia) vs Vernon (Canadá): Vernon (Canadá) es 3,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-vernon-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-vernon-ca>
+- [Venta en Chía (Colombia) vs La Roche-sur-Yon (Francia): La Roche-sur-Yon (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-chia-co-vs-la-roche-sur-yon-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-chia-co-vs-la-roche-sur-yon-fr>
 - [Venta en Colombia: con ascensor el m² cuesta 9,6 % más (diciembre de 2026)](prima-ascensor-venta-colombia.md) — estudio: <https://www.aptologia.com/estudios/prima-ascensor-venta-colombia>
 - [Vivir en Barranquilla en cifras: arriendo de $ 2.500.000, 12,3 delitos por 1.000 habitantes y 68,7 % de internet por fibra (diciembre de 2026)](vivir-en-barranquilla-arriendo-seguridad-internet-colombia.md) — estudio: <https://www.aptologia.com/estudios/vivir-en-barranquilla-arriendo-seguridad-internet-colombia>
 - [¿Qué tan desiguales son los precios de arriendo en Anapoima (Colombia)? Gini de 0,11 y el m² del 10 % más caro vale 1,6 veces el del 10 % más barato (diciembre](desigualdad-precios-m2-arriendo-anapoima-colombia.md) — estudio: <https://www.aptologia.com/estudios/desigualdad-precios-m2-arriendo-anapoima-colombia>
